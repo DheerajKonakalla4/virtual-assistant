@@ -1,0 +1,16 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.env
+
+# Personal data saved by the assistant
+memory.json
+
+# pywhatkit log
+PyWhatKit_DB.txt
+
+# Old experiments with API keys in the source. Do not commit.
+d1.py
+d2.py
+upgraded.py
